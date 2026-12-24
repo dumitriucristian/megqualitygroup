@@ -1,6 +1,12 @@
 node_modules/
 .next/
+.npm/
+.pnpm-store/
+coverage/
+dist/
+build/
 .env*
 !.env.example
 *.tsbuildinfo
+*.log
 .DS_Store
