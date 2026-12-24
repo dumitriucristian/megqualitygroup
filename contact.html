@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — MEG Quality Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--espresso:#14100B; --espresso2:#1C1710; --gold:#C9A96E; --gold2:#E3C98F; --cream:#F5EFE6; --muted:#9C8F7C;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;background:var(--espresso);color:var(--cream);width:1440px}
+  h1,h2,h3,h4,.serif{font-family:'Fraunces',serif}
+  .gold{color:var(--gold)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 48px}
+  .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .btn{display:inline-block;padding:15px 34px;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;text-decoration:none;border:none;cursor:pointer}
+  .btn-gold{background:var(--gold);color:#1a1409}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 48px;border-bottom:1px solid rgba(201,169,110,.15)}
+  nav .logo img{height:64px;display:block}
+  nav ul{display:flex;gap:38px;list-style:none}
+  nav ul a{color:var(--cream);text-decoration:none;font-size:14px;letter-spacing:.04em;opacity:.85}
+  nav ul a.active{color:var(--gold);opacity:1}
+  .lang{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+  .lang b{color:var(--gold)}
+
+  .phead{text-align:center;padding:80px 0 10px}
+  .phead h1{font-size:56px;font-weight:600;line-height:1.08;margin:14px 0 18px}
+  .phead p{font-size:18px;color:#CDBFAC;max-width:620px;margin:0 auto;line-height:1.7}
+
+  section.block{padding:66px 0}
+  h2.title{font-size:34px;font-weight:600;line-height:1.12}
+
+  /* contact grid */
+  .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  /* info side */
+  .info-block{margin-bottom:34px}
+  .info-block .lbl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px}
+  .info-block .val{font-size:22px;font-family:'Fraunces',serif;color:var(--cream)}
+  .info-block .val a{color:var(--cream);text-decoration:none}
+  .info-block .sub{font-size:14px;color:var(--muted);margin-top:6px}
+  .locs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:6px}
+  .loc{border:1px solid rgba(201,169,110,.18);border-radius:4px;padding:20px 22px;background:var(--espresso2)}
+  .loc h4{font-size:16px;font-weight:600;margin-bottom:6px}
+  .loc p{font-size:13.5px;color:#B8AB98;line-height:1.55}
+
+  /* form card */
+  .form-card{background:var(--espresso2);border:1px solid rgba(201,169,110,.2);border-radius:6px;padding:40px 40px 44px}
+  .form-card h3{font-size:24px;font-weight:600;margin-bottom:4px}
+  .form-card .fsub{font-size:14px;color:var(--muted);margin-bottom:26px}
+  .field{margin-bottom:18px}
+  .field label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .field input,.field select,.field textarea{width:100%;background:var(--espresso);border:1px solid rgba(201,169,110,.25);border-radius:3px;padding:13px 14px;color:var(--cream);font-family:'Inter',sans-serif;font-size:14.5px}
+  .field textarea{height:120px;resize:none}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .placeholder{color:#6f6453}
+
+  .amb{background:var(--espresso2);border-top:1px solid rgba(201,169,110,.14);border-bottom:1px solid rgba(201,169,110,.14)}
+  .amb-inner{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+  .amb .chip{background:#0C3A44;border-radius:8px;height:86px;display:flex;align-items:center;padding:0 22px}
+  .amb .chip img{height:54px;display:block}
+  .amb h3{font-size:22px;font-weight:600}
+  .amb .role{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:6px 0 10px;font-weight:600}
+  .amb p{font-size:14px;color:#B8AB98;line-height:1.6}
+  .amb .cc a{color:var(--cream);text-decoration:none;font-size:14px;display:block;margin-bottom:6px}
+  .amb .cc a b{color:var(--gold);font-weight:500}
+
+  footer{border-top:1px solid rgba(201,169,110,.15);padding:48px 0 36px}
+  .foot{display:flex;justify-content:space-between;align-items:center}
+  footer img{height:54px}
+  footer p{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo"><img src="assets/meg_gold.png" alt="MEG Quality Group"></div>
+  <ul>
+    <li><a href="#">The Group</a></li>
+    <li><a href="#">Divisions</a></li>
+    <li><a href="#">Our Circle</a></li>
+    <li><a href="#">Opportunities</a></li>
+    <li><a href="#" class="active">Contact</a></li>
+  </ul>
+  <div class="lang"><b>EN</b> · SV · ES</div>
+</nav>
+
+<div class="phead wrap">
+  <div class="eyebrow">Let’s talk</div>
+  <h1>Contact MEG</h1>
+  <p>Investor, municipality, cultural partner or client — tell us how you’d like to connect with the MEG circle and we’ll get back to you.</p>
+</div>
+
+<section class="block">
+  <div class="wrap cgrid">
+
+    <!-- INFO -->
+    <div>
+      <div class="info-block">
+        <div class="lbl">Email</div>
+        <div class="val"><a href="/cdn-cgi/l/email-protection#0d6e6263796c6e794d60686a7c786c616479746a7f62787d236e6260"><span class="__cf_email__" data-cfemail="43202c2d37222037032e26243236222f2a373a24312c36336d202c2e">[email&#160;protected]</span></a></div>
+        <div class="sub">For all enquiries — group, divisions and investors.</div>
+      </div>
+      <div class="info-block">
+        <div class="lbl">Phone</div>
+        <div class="val">073 598 74 03</div>
+        <div class="sub">Sweden · business hours CET.</div>
+      </div>
+      <div class="info-block">
+        <div class="lbl">Online</div>
+        <div class="val">www.megqualitygroup.com</div>
+      </div>
+      <div class="info-block">
+        <div class="lbl">Where we operate</div>
+        <div class="locs">
+          <div class="loc"><h4>Sweden</h4><p>Headquarters &amp; national services — MEG Quality Group AB.</p></div>
+          <div class="loc"><h4>Latin America</h4><p>MEG Eco Solutions — clean-energy technology &amp; partnerships.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-card">
+      <h3>Send us a message</h3>
+      <div class="fsub">We usually reply within two business days.</div>
+      <div class="row2">
+        <div class="field"><label>Name</label><input type="text" placeholder="Your name" class="placeholder"></div>
+        <div class="field"><label>Email</label><input type="text" placeholder="you@company.com" class="placeholder"></div>
+      </div>
+      <div class="field"><label>I’m reaching out as</label><select><option>Investor / Partner</option><option>Municipality / Operator</option><option>Cultural partner</option><option>Client</option><option>Other</option></select></div>
+      <div class="field"><label>Division of interest</label><select><option>The Group</option><option>MEG Quality — Services</option><option>MEG Eco Solutions</option><option>Rico Beso</option><option>MIC Unity</option></select></div>
+      <div class="field"><label>Message</label><textarea placeholder="Tell us a little about what you have in mind…" class="placeholder"></textarea></div>
+      <button class="btn btn-gold">Send message →</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- AMBASSADOR / Rico Beso contact -->
+<section class="block amb">
+  <div class="wrap amb-inner">
+    <div class="chip"><img src="assets/ricobeso.png"></div>
+    <div>
+      <h3>Rigoberto Corrales Estevez</h3>
+      <div class="role">Team Leader &amp; Official Brand Ambassador · Rico Beso</div>
+      <p>For Rico Beso — culture, crafts and partnerships — you can also reach our brand ambassador directly.</p>
+    </div>
+    <div class="cc">
+      <a href="#"><b>Email</b> &nbsp; <span class="__cf_email__" data-cfemail="2a58434d456a58434945484f594504494547">[email&#160;protected]</span></a>
+      <a href="#"><b>WhatsApp</b> &nbsp; +46 79 034 17 47</a>
+      <a href="#"><b>Web</b> &nbsp; www.ricobeso.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/meg_gold.png" alt="MEG">
+    <p>MEG Quality Group AB · www.megqualitygroup.com · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="eb8884859f8a889fab868e8c9a9e8a87829f928c99849e9bc5888486">[email&#160;protected]</a></p>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

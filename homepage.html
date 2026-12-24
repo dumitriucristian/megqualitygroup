@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEG Quality Group — Website Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --espresso:#14100B; --espresso2:#1C1710; --gold:#C9A96E; --gold2:#E3C98F;
+    --cream:#F5EFE6; --muted:#9C8F7C;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;background:var(--espresso);color:var(--cream);width:1440px}
+  h1,h2,h3,.serif{font-family:'Fraunces',serif}
+  .gold{color:var(--gold)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 48px}
+  .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .btn{display:inline-block;padding:14px 30px;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;text-decoration:none}
+  .btn-gold{background:var(--gold);color:#1a1409}
+  .btn-ghost{border:1px solid rgba(201,169,110,.5);color:var(--gold)}
+
+  /* NAV */
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 48px;border-bottom:1px solid rgba(201,169,110,.15);position:relative;z-index:5}
+  nav .logo img{height:64px;display:block}
+  nav ul{display:flex;gap:38px;list-style:none}
+  nav ul a{color:var(--cream);text-decoration:none;font-size:14px;letter-spacing:.04em;opacity:.85}
+  nav ul a.active{color:var(--gold);opacity:1}
+  .lang{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+  .lang b{color:var(--gold)}
+
+  /* HERO */
+  .hero{position:relative;height:720px;overflow:hidden;display:flex;align-items:center}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,5,.92) 0%,rgba(10,8,5,.75) 42%,rgba(10,8,5,.35) 100%)}
+  .hero .inner{position:relative;max-width:1200px;margin:0 auto;padding:0 48px;width:100%}
+  .hero h1{font-size:62px;line-height:1.05;font-weight:600;max-width:720px;margin:22px 0 20px}
+  .hero p.sub{font-size:19px;line-height:1.6;color:#D9CEBE;max-width:560px;margin-bottom:34px}
+  .hero .cta{display:flex;gap:16px}
+  .hero .megmark{height:70px;margin-bottom:6px}
+
+  /* SECTION base */
+  section.block{padding:104px 0}
+  .center{text-align:center}
+  .lead{font-size:17px;line-height:1.75;color:#CDBFAC}
+  h2.title{font-size:44px;font-weight:600;line-height:1.1;margin:14px 0 0}
+
+  /* INTRO stats */
+  .intro-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:10px}
+  .stat{border-left:2px solid var(--gold);padding:6px 0 6px 20px}
+  .stat .n{font-family:'Fraunces',serif;font-size:40px;color:var(--gold);line-height:1}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:8px;letter-spacing:.02em}
+
+  /* DIVISIONS */
+  .div-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:54px}
+  .card{background:var(--espresso2);border:1px solid rgba(201,169,110,.16);border-radius:4px;overflow:hidden}
+  .card .ph{position:relative;height:230px;overflow:hidden}
+  .card .ph img{width:100%;height:100%;object-fit:cover}
+  .card .ph .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,11,0) 28%,rgba(20,16,11,.6) 62%,rgba(20,16,11,.96) 100%)}
+  .chip{position:absolute;bottom:22px;left:26px;z-index:2}
+  .chip img{max-height:56px;max-width:238px;width:auto;height:auto;display:block;filter:drop-shadow(0 3px 10px rgba(0,0,0,.75))}
+  .card .body{padding:26px 28px 30px}
+  .card .tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .card h3{font-size:25px;font-weight:600;margin:8px 0 10px}
+  .card p{font-size:14.5px;line-height:1.65;color:#B8AB98}
+  .card .arrow{margin-top:18px;font-size:13px;color:var(--gold);letter-spacing:.04em;font-weight:600}
+
+  /* CIRCLE */
+  .circle-wrap{background:var(--espresso2);border-top:1px solid rgba(201,169,110,.14);border-bottom:1px solid rgba(201,169,110,.14)}
+  .circle{display:flex;align-items:center;justify-content:center;gap:0;margin-top:60px;flex-wrap:nowrap}
+  .node{width:188px;text-align:center}
+  .node .ring{width:120px;height:120px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;background:radial-gradient(circle at 50% 35%,rgba(201,169,110,.16),transparent 70%)}
+  .node .ring span{font-family:'Fraunces',serif;font-size:30px;color:var(--gold)}
+  .node h4{font-size:15px;font-weight:600;letter-spacing:.02em}
+  .node p{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.5}
+  .conn{color:var(--gold);font-size:26px;opacity:.6;padding:0 4px;margin-bottom:60px}
+
+  /* OPPORTUNITIES */
+  .opp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+  .opp{background:linear-gradient(160deg,rgba(201,169,110,.1),rgba(201,169,110,.02));border:1px solid rgba(201,169,110,.22);border-radius:4px;padding:34px 28px}
+  .opp .ic{font-size:26px;margin-bottom:16px}
+  .opp h3{font-size:20px;font-weight:600;margin-bottom:10px}
+  .opp p{font-size:14px;line-height:1.6;color:#B8AB98}
+
+  /* CTA band */
+  .cta-band{text-align:center;padding:92px 0}
+  .cta-band h2{font-size:40px;font-weight:600;max-width:720px;margin:0 auto 18px}
+  .cta-band p{color:#C8BAA6;max-width:540px;margin:0 auto 30px;font-size:16px;line-height:1.6}
+
+  /* FOOTER */
+  footer{border-top:1px solid rgba(201,169,110,.15);padding:54px 0 40px}
+  .foot{display:flex;justify-content:space-between;align-items:flex-start}
+  footer img{height:54px;margin-bottom:16px}
+  footer p{font-size:13px;color:var(--muted);line-height:1.7}
+  .foot-links{display:flex;gap:56px}
+  .foot-links h5{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .foot-links a{display:block;color:#B8AB98;text-decoration:none;font-size:13.5px;margin-bottom:9px}
+  .copy{text-align:center;color:#6b5f4d;font-size:12px;margin-top:40px;letter-spacing:.03em}
+  .badge{display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#1a1409;background:var(--gold);padding:5px 12px;border-radius:2px;font-weight:700}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo"><img src="assets/meg_gold.png" alt="MEG Quality Group"></div>
+  <ul>
+    <li><a href="#" class="active">The Group</a></li>
+    <li><a href="#">Divisions</a></li>
+    <li><a href="#">Our Circle</a></li>
+    <li><a href="#">Opportunities</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <div class="lang"><b>EN</b> · SV · ES</div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <img class="bg" src="assets/photo_hero.png" alt="">
+  <div class="scrim"></div>
+  <div class="inner">
+    <div class="eyebrow">Swedish · Independent · Circular</div>
+    <h1>One group.<br>Many brands<br>with <span class="gold">purpose.</span></h1>
+    <p class="sub">MEG Quality Group is an independent concern built on a circular economy — we produce, transform, sell and broadcast with our own means.</p>
+    <div class="cta">
+      <a href="#" class="btn btn-gold">Explore our divisions</a>
+      <a href="#" class="btn btn-ghost">Investor relations →</a>
+    </div>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="block">
+  <div class="wrap intro-grid">
+    <div>
+      <div class="eyebrow">Who we are</div>
+      <h2 class="title">A concern of independent brands, united by one standard of quality.</h2>
+      <p class="lead" style="margin-top:22px">From national services in Sweden to clean-energy technology in Latin America, from artisan culture to our own audiovisual productions — MEG brings distinct businesses together into a single, self-sustaining circle.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">4</div><div class="l">Divisions under one group</div></div>
+      <div class="stat"><div class="n">20+</div><div class="l">Years of service experience</div></div>
+      <div class="stat"><div class="n">100%</div><div class="l">Independent & in-house</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">Continents of activity</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVISIONS -->
+<section class="block" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">The brands behind MEG</div>
+      <h2 class="title">Our Divisions</h2>
+    </div>
+    <div class="div-grid">
+
+      <div class="card">
+        <div class="ph"><img src="assets/photo_services.png" alt=""><div class="ov"></div><div class="chip"><img src="assets/meg_quality.png" style="max-height:64px"></div></div>
+        <div class="body">
+          <div class="tag">National services · Sweden</div>
+          <h3>MEG Quality</h3>
+          <p>Professional services for private individuals and companies — cleaning, gardening and snow removal — backed by 20 years of experience and excellent references.</p>
+          <div class="arrow">Discover the services →</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ph"><img src="assets/photo_eco.png" alt=""><div class="ov"></div><div class="chip"><img src="assets/ecosolutions.png"></div></div>
+        <div class="body">
+          <div class="tag">Clean technology · Latin America</div>
+          <h3>MEG Eco Solutions</h3>
+          <p>Exclusive Latin-American representative of Waste PowerTech — a proven, non-combustion “molecular disintegration” technology that turns waste into clean electricity.</p>
+          <div class="arrow">See the technology →</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ph"><img src="assets/photo_ricobeso.png" alt=""><div class="ov"></div><div class="chip"><img src="assets/ricobeso.png" style="max-height:82px"></div></div>
+        <div class="body">
+          <div class="tag">Culture & crafts · Online store</div>
+          <h3>Rico Beso</h3>
+          <p>A platform producing handmade crafts, paintings and books — an online store that celebrates and promotes the cultures of countries around the world.</p>
+          <div class="arrow">Visit the store →</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ph"><img src="assets/photo_music.png" alt=""><div class="ov"></div><div class="chip"><img src="assets/micunity.png"></div></div>
+        <div class="body">
+          <div class="tag">Music & audiovisual production</div>
+          <h3>MIC Unity</h3>
+          <p>A conscious hip-hop artist produced by our in-house audiovisual team — rap with a message for society, and a platform open to more national and international artists.</p>
+          <div class="arrow">Meet the artist →</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CIRCLE -->
+<section class="block circle-wrap">
+  <div class="wrap center">
+    <div class="eyebrow">How it all connects</div>
+    <h2 class="title">Our Circular Economy</h2>
+    <p class="lead" style="max-width:660px;margin:18px auto 0">Each division feeds the next. Technology recovers value from waste, that value becomes product, product carries culture, and our own media broadcasts it all — a self-sustaining loop.</p>
+    <div class="circle">
+      <div class="node"><div class="ring"><span>01</span></div><h4>Waste</h4><p>Hard-to-recycle materials collected</p></div>
+      <div class="conn">→</div>
+      <div class="node"><div class="ring"><span>02</span></div><h4>Technology</h4><p>WPT converts it to clean energy</p></div>
+      <div class="conn">→</div>
+      <div class="node"><div class="ring"><span>03</span></div><h4>Product</h4><p>Reclaimed materials become craft</p></div>
+      <div class="conn">→</div>
+      <div class="node"><div class="ring"><span>04</span></div><h4>Culture</h4><p>Rico Beso shares world cultures</p></div>
+      <div class="conn">→</div>
+      <div class="node"><div class="ring"><span>05</span></div><h4>Broadcast</h4><p>In-house media promotes it all</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OPPORTUNITIES -->
+<section class="block">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">For investors & partners</div>
+      <h2 class="title">Opportunities to Collaborate</h2>
+      <p class="lead" style="max-width:620px;margin:18px auto 0">We are open to building a circular economy from several angles. This is what we have built in-house — and how you can come in.</p>
+    </div>
+    <div class="opp-grid">
+      <div class="opp"><div class="ic gold">◈</div><h3>Green Funds</h3><p>Investment and green financing for waste-to-energy projects with MEG Eco Solutions & Waste PowerTech across Latin America.</p></div>
+      <div class="opp"><div class="ic gold">◈</div><h3>Cultural Investment</h3><p>Partners for Rico Beso — scaling artisan production and the online cultural marketplace.</p></div>
+      <div class="opp"><div class="ic gold">◈</div><h3>Music & Audiovisual</h3><p>Backing for our production house and for national and international artists with a message.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="circle-wrap">
+  <div class="cta-band wrap">
+    <span class="badge">Long-term vision</span>
+    <h2 style="margin-top:22px">Building value today — with an eye on the public markets tomorrow.</h2>
+    <p>Whether you are a fund, a municipality or a cultural partner, there is a way into the MEG circle. Let’s talk.</p>
+    <a href="#" class="btn btn-gold">Start a conversation →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div style="max-width:320px">
+        <img src="assets/meg_gold.png" alt="MEG">
+        <p>MEG Quality Group — an independent Swedish concern uniting services, technology, culture and media in one circular economy.</p>
+      </div>
+      <div class="foot-links">
+        <div>
+          <h5>Divisions</h5>
+          <a href="#">MEG Quality</a><a href="#">MEG Eco Solutions</a><a href="#">Rico Beso</a><a href="#">MIC Unity</a>
+        </div>
+        <div>
+          <h5>Group</h5>
+          <a href="#">Our Circle</a><a href="#">Opportunities</a><a href="#">Contact</a>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <a href="#"><span class="__cf_email__" data-cfemail="ef86818980af828a889e9a8e83869b96c19c8a">[email&#160;protected]</span></a><a href="#">megquality.se</a><a href="#">Sweden · Latin America</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">© 2027 MEG Quality Group AB · All rights reserved · Concept preview</div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

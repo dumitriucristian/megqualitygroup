@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEG Eco Solutions — Division Page Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--espresso:#14100B; --espresso2:#1C1710; --gold:#C9A96E; --gold2:#E3C98F; --cream:#F5EFE6; --muted:#9C8F7C;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;background:var(--espresso);color:var(--cream);width:1440px}
+  h1,h2,h3,.serif{font-family:'Fraunces',serif}
+  .gold{color:var(--gold)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 48px}
+  .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .btn{display:inline-block;padding:14px 30px;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;text-decoration:none}
+  .btn-gold{background:var(--gold);color:#1a1409}
+  .btn-ghost{border:1px solid rgba(201,169,110,.5);color:var(--gold)}
+
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 48px;border-bottom:1px solid rgba(201,169,110,.15);position:relative;z-index:5}
+  nav .logo img{height:64px;display:block}
+  nav ul{display:flex;gap:38px;list-style:none}
+  nav ul a{color:var(--cream);text-decoration:none;font-size:14px;letter-spacing:.04em;opacity:.85}
+  nav ul a.active{color:var(--gold);opacity:1}
+  .lang{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+  .lang b{color:var(--gold)}
+
+  /* breadcrumb hero */
+  .phero{position:relative;height:520px;overflow:hidden;display:flex;align-items:flex-end}
+  .phero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .phero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,5,.45) 0%,rgba(10,8,5,.4) 40%,rgba(10,8,5,.95) 100%)}
+  .phero .inner{position:relative;max-width:1200px;margin:0 auto;padding:0 48px 56px;width:100%}
+  .crumb{font-size:13px;color:var(--muted);margin-bottom:18px;letter-spacing:.04em}
+  .crumb b{color:var(--gold);font-weight:500}
+  .phero .chip{display:inline-flex;align-items:center;margin-bottom:22px}
+  .phero .chip img{max-height:76px;max-width:340px;width:auto;height:auto;display:block;filter:drop-shadow(0 3px 12px rgba(0,0,0,.8))}
+  .phero h1{font-size:54px;line-height:1.06;font-weight:600;max-width:760px;margin-bottom:16px}
+  .phero p{font-size:18px;color:#D9CEBE;max-width:620px;line-height:1.6}
+
+  section.block{padding:92px 0}
+  .lead{font-size:17px;line-height:1.75;color:#CDBFAC}
+  h2.title{font-size:40px;font-weight:600;line-height:1.12}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .two img{width:100%;border-radius:6px;border:1px solid rgba(201,169,110,.2)}
+
+  .pill{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,169,110,.4);border-radius:40px;padding:6px 14px;margin:0 8px 10px 0}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:54px}
+  .step{background:var(--espresso2);border:1px solid rgba(201,169,110,.16);border-radius:4px;padding:30px 24px}
+  .step .n{font-family:'Fraunces',serif;font-size:34px;color:var(--gold);line-height:1}
+  .step h4{font-size:17px;font-weight:600;margin:14px 0 8px}
+  .step p{font-size:13.5px;color:#B8AB98;line-height:1.6}
+
+  .partner{background:var(--espresso2);border-top:1px solid rgba(201,169,110,.14);border-bottom:1px solid rgba(201,169,110,.14)}
+  .partner .inner{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:center}
+  .factbox{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:8px}
+  .fact{border-left:2px solid var(--gold);padding:4px 0 4px 18px}
+  .fact .n{font-family:'Fraunces',serif;font-size:32px;color:var(--gold);line-height:1}
+  .fact .l{font-size:13px;color:var(--muted);margin-top:7px}
+
+  .cta-band{text-align:center;padding:88px 0}
+  .cta-band h2{font-size:38px;font-weight:600;max-width:720px;margin:0 auto 18px}
+  .cta-band p{color:#C8BAA6;max-width:540px;margin:0 auto 30px;font-size:16px;line-height:1.6}
+  .badge{display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#1a1409;background:var(--gold);padding:5px 12px;border-radius:2px;font-weight:700}
+
+  footer{border-top:1px solid rgba(201,169,110,.15);padding:48px 0 36px}
+  .foot{display:flex;justify-content:space-between;align-items:center}
+  footer img{height:54px}
+  footer p{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo"><img src="assets/meg_gold.png" alt="MEG Quality Group"></div>
+  <ul>
+    <li><a href="#">The Group</a></li>
+    <li><a href="#" class="active">Divisions</a></li>
+    <li><a href="#">Our Circle</a></li>
+    <li><a href="#">Opportunities</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <div class="lang"><b>EN</b> · SV · ES</div>
+</nav>
+
+<header class="phero">
+  <img class="bg" src="assets/photo_eco.png" alt="">
+  <div class="scrim"></div>
+  <div class="inner">
+    <div class="crumb">Home &nbsp;/&nbsp; Divisions &nbsp;/&nbsp; <b>MEG Eco Solutions</b></div>
+    <div class="chip"><img src="assets/ecosolutions.png"></div>
+    <h1>Turning waste into <span class="gold">clean energy.</span></h1>
+    <p>MEG Eco Solutions is the exclusive Latin-American representative of Waste PowerTech — bringing proven, non-combustion technology to the region.</p>
+  </div>
+</header>
+
+<section class="block">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">The technology</div>
+      <h2 class="title" style="margin:14px 0 20px">Molecular disintegration, not incineration.</h2>
+      <p class="lead">Waste PowerTech’s thermochemical process breaks down hard-to-recycle waste at a molecular level — <b class="gold">without combustion</b> — recovering clean electricity and reducing landfill. MEG Eco Solutions represents this technology exclusively across Latin America.</p>
+      <div style="margin-top:26px">
+        <span class="pill">No combustion</span><span class="pill">Low emissions</span><span class="pill">Waste-to-energy</span><span class="pill">Proven in Europe</span>
+      </div>
+    </div>
+    <div><img src="assets/photo_eco.png" alt="Waste-to-energy facility"></div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div style="text-align:center">
+      <div class="eyebrow">How the process works</div>
+      <h2 class="title" style="margin-top:12px">From waste to watt</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h4>Collect</h4><p>Hard-to-recycle residual waste is gathered and prepared for processing.</p></div>
+      <div class="step"><div class="n">02</div><h4>Disintegrate</h4><p>A thermochemical reaction breaks material down molecularly — without burning.</p></div>
+      <div class="step"><div class="n">03</div><h4>Convert</h4><p>The recovered synthesis gas is turned into clean, usable electricity.</p></div>
+      <div class="step"><div class="n">04</div><h4>Return</h4><p>Energy feeds the grid; value returns to communities and the MEG circle.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="partner">
+  <div class="block wrap inner">
+    <div>
+      <div class="eyebrow">Our partner</div>
+      <h2 class="title" style="margin:14px 0 18px">Powered by Waste PowerTech</h2>
+      <p class="lead">A European clean-technology company with an operational reference plant in Europe. MEG Eco Solutions brings their system to Latin-American municipalities and private operators as their exclusive regional representative.</p>
+      <a href="#" class="btn btn-ghost" style="margin-top:26px">Partnership details →</a>
+    </div>
+    <div class="factbox">
+      <div class="fact"><div class="n">0</div><div class="l">Combustion in the process</div></div>
+      <div class="fact"><div class="n">1</div><div class="l">Exclusive region: Latin America</div></div>
+      <div class="fact"><div class="n">↺</div><div class="l">Circular by design</div></div>
+      <div class="fact"><div class="n">⚡</div><div class="l">Clean electricity output</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta-band wrap">
+    <span class="badge">For municipalities &amp; investors</span>
+    <h2 style="margin-top:22px">Bring clean waste-to-energy to your region.</h2>
+    <p>We work with municipalities, operators and green funds to deploy the technology where it is needed most.</p>
+    <a href="#" class="btn btn-gold">Request information →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/meg_gold.png" alt="MEG">
+    <p>MEG Eco Solutions · a division of MEG Quality Group AB · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="deb7b0b8b19eb3bbb9afabbfb2b7aaa7f0adbb">[email&#160;protected]</a></p>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
